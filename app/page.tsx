@@ -86,9 +86,7 @@ export default function Home() {
           <div className="hero-copy">
             <p className="eyebrow">INSERT COIN • ATARI ARCADE / 1986</p>
             <h1>
-              SKATE
-              <br />
-              <em>OR DIE.</em>
+              SKATE OR ...?
             </h1>
             <p className="intro">
               Master all four skate parks. Survive Skate City and chase the high score!
@@ -98,7 +96,10 @@ export default function Home() {
             </a>
           </div>
           <div className="art" aria-hidden="true">
-            <div className="board" />
+            <div className="board">
+              <span className="board-truck" />
+              <span className="board-truck" />
+            </div>
             <div className="logo720">720°</div>
             <span>SKATE CITY // 01</span>
           </div>
