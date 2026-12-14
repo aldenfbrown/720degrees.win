@@ -1,6 +1,5 @@
 node_modules/
 .next/
-.open-next/
 .wrangler/
 .env*
 next-env.d.ts
