@@ -3,6 +3,4 @@ node_modules/
 .wrangler/
 .env*
 next-env.d.ts
-.history/package_20261212203922.json
-.history/package_20261212204700.json
-.history/package_20261212204705.json
+.history/*
