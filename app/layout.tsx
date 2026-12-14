@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import "@fontsource-variable/nunito";
 import "@fontsource/press-start-2p/latin-400.css";
+import "@fontsource/tomorrow/latin-900-italic.css";
 import "@fontsource/vt323/latin-400.css";
 import "./globals.css";
 export const metadata: Metadata = {

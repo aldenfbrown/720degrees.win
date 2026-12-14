@@ -73,26 +73,25 @@ export default function Home() {
     <>
       <header>
         <a className="brand" href="#top">
-          720°<small> / FIELD GUIDE</small>
+          720°<small> / By Face Plant</small>
         </a>
         <nav>
-          <a href="#route">Walkthrough</a>
-          <a href="#events">Events</a>
-          <a href="#tracker">Progress</a>
+          <a href="#game-plan">Game Plan</a>
+          <a href="#parks">Parks</a>
+          <a href="#sessions">Sessions</a>
         </nav>
       </header>
       <main id="top">
         <section className="hero">
           <div className="hero-copy">
             <p className="eyebrow">INSERT COIN • ATARI ARCADE / 1986</p>
-            <h1>
-              SKATE OR ...?
-            </h1>
+            <h1>SKATE OR ...?</h1>
             <p className="intro">
-              Master all four skate parks. Survive Skate City and chase the high score!
+              Master all four skate parks. Survive Skate City and chase the high
+              score!
             </p>
-            <a className="cta" href="#route">
-            THE GAME PLAN ↗
+            <a className="cta" href="#game-plan">
+              THE GAME PLAN ↗
             </a>
           </div>
           <div className="art" aria-hidden="true">
@@ -108,7 +107,7 @@ export default function Home() {
           4 EVENTS <b>✦</b> 1 CITY <b>✦</b> NO TIME TO WASTE <b>✦</b> KEEP
           MOVING
         </div>
-        <section id="route">
+        <section id="game-plan">
           <p className="eyebrow">01 / THE GAME PLAN</p>
           <h2>Beat the streets.</h2>
           <p className="muted">
@@ -125,9 +124,9 @@ export default function Home() {
             ))}
           </div>
         </section>
-        <section id="events">
-          <p className="eyebrow">02 / EVENT SCHOOL</p>
-          <h2>Four ways to win.</h2>
+        <section id="parks">
+          <p className="eyebrow">02 / PARKS</p>
+          <h2>Four skate parks to master.</h2>
           <div className="cards">
             {events.map((e) => (
               <article className="event" key={e.name}>
@@ -173,9 +172,9 @@ export default function Home() {
             </p>
           </article>
         </section>
-        <section id="tracker">
-          <p className="eyebrow">05 / YOUR TRAINING LOG</p>
-          <h2>Track your run.</h2>
+        <section id="sessions">
+          <p className="eyebrow">05 / PRACTICE SESSIONS</p>
+          <h2>Track your sessions.</h2>
           <div className="tracker">
             <div>
               <div className="progresshead">
