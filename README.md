@@ -1,4 +1,4 @@
-# 720° — Skate or Die
+# 720° — Skate or...?
 
 Standalone Next.js fan strategy site for the original Atari arcade game. No database or API keys needed. Progress uses browser localStorage.
 
